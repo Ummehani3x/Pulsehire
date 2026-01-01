@@ -1,0 +1,7 @@
+This is a dummy resume content for testing purposes.
+React
+Node.js
+TypeScript
+Tailwind CSS
+Full Stack Developer
+Senior Experience
